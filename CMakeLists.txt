@@ -13,11 +13,11 @@ FetchContent_Declare(
   llama
   GIT_REPOSITORY https://github.com/ggerganov/llama.cpp
   GIT_TAG        master
-  SOURCE_DIR     "/Users/pipe/llama.cpp"
+  SOURCE_DIR     "/Users/pipe/llama.cpp" #se debe cambiar esta ruta por la ruta local donde se haya clonado el repositorio de llama.cpp
 )
 
-set(LLAMA_INCLUDE_DIR "/Users/pipe/llama.cpp")
-set(LLAMA_COMMON_DIR "/Users/pipe/llama.cpp/common")
+set(LLAMA_INCLUDE_DIR "/Users/pipe/llama.cpp") #se debe cambiar esta ruta por la ruta local donde se haya clonado el repositorio de llama.cpp
+set(LLAMA_COMMON_DIR "/Users/pipe/llama.cpp/common") #se debe cambiar esta ruta por la ruta local donde se haya clonado el repositorio de llama.cpp
 
 FetchContent_MakeAvailable(llama)
 llama_add_compile_flags()
