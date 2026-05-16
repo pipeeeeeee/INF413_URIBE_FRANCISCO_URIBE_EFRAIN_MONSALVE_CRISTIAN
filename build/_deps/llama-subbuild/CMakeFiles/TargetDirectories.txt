@@ -1,0 +1,3 @@
+/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/CMakeFiles/llama-populate.dir
+/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/CMakeFiles/edit_cache.dir
+/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/CMakeFiles/rebuild_cache.dir

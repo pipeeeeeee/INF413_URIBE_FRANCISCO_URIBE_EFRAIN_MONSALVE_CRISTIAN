@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/CMakeFiles/llama-populate"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/CMakeFiles/llama-populate.rule"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/CMakeFiles/llama-populate-complete.rule"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-build.rule"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-configure.rule"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-download.rule"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-install.rule"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-mkdir.rule"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-patch.rule"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-test.rule"
+		},
+		{
+			"file" : "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEN\u0303O Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-subbuild/llama-populate-prefix/src/llama-populate-stamp/llama-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"llama-populate"
+		],
+		"name" : "llama-populate"
+	}
+}
