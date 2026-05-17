@@ -1,5 +1,5 @@
 file(REMOVE_RECURSE
-  "../../../../bin/libggml-base.0.11.1.dylib"
+  "../../../../bin/libggml-base.0.12.0.dylib"
   "../../../../bin/libggml-base.0.dylib"
   "../../../../bin/libggml-base.dylib"
   "../../../../bin/libggml-base.pdb"

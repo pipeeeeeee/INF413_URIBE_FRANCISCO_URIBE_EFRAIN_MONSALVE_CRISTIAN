@@ -1,3 +1,14 @@
+/**
+ * Búsqueda semántica con embeddings usando llama.cpp.
+ * Compara Ball-Tree, KD-Tree y fuerza bruta en tiempo y memoria.
+ *
+ * Ejecutar:
+ *   ./json_embeddings --model ../models/all-MiniLM-L6-v2.Q8_0.gguf
+ *
+ * En CMakeLists.txt cambiar las rutas de llama.cpp por las de su máquina.
+ * Para cambiar el dataset modificar la variable dataset_file en el main.
+ */
+
 #include "arg.h"
 #include "common.h"
 #include "log.h"
@@ -182,7 +193,7 @@ int main(int argc, char ** argv) {
     common_params params;
 
     // Parsear argumentos
-    std::string dataset_file = "../dataset/latam_cities.jsonl";
+    std::string dataset_file = "../dataset/latam_cities_10000.jsonl";
     for (int i = 1; i < argc; ++i) {
         std::string arg = argv[i];
         if (arg == "--dataset" && i + 1 < argc) {
@@ -274,7 +285,9 @@ int main(int argc, char ** argv) {
     // 6. Imprimir tiempos de construccion y memoria
     std::cout << "[Construccion] Ball-Tree : " << tiempo_construccion_bt << " ms\n";
     std::cout << "[Construccion] KD-Tree   : " << tiempo_construccion_kd << " ms\n";
+    std::cout << "[Memoria] Fuerza Bruta   : " << (dataset_embeddings.size() * 384 * sizeof(float)) / 1024.0 << " KB\n";
     std::cout << "[Memoria] Ball-Tree      : " << arbol_bt.memoriaBytes() / 1024.0 << " KB\n";
+    std::cout << "[Memoria] KD-Tree        : " << arbol_kd.memoriaBytes() / 1024.0 << " KB\n";
     std::cout << "========================================\n";
 
     LOG_INF("%s: Dataset procesado. Listo para consultas.\n", __func__);

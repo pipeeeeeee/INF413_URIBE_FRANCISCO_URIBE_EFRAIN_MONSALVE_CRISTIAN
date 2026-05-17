@@ -573,59 +573,59 @@ llama__common_OBJECTS = \
 # External object files for target llama-common
 llama__common_EXTERNAL_OBJECTS =
 
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/arg.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat-auto-parser-generator.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat-auto-parser-helpers.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat-diff-analyzer.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat-peg-parser.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/common.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/console.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/debug.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/download.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/fit.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/hf-cache.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/json-partial.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/json-schema-to-grammar.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/llguidance.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/log.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/ngram-cache.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/ngram-map.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/ngram-mod.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/peg-parser.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/preset.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/regex-partial.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/reasoning-budget.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/sampling.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/speculative.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/unicode.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/lexer.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/parser.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/runtime.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/value.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/string.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/caps.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/__/__/__/license.cpp.o
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/build.make
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/libllama-common-base.a
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/vendor/cpp-httplib/libcpp-httplib.a
-bin/libllama-common.0.0.9173.dylib: bin/libllama.0.0.9173.dylib
-bin/libllama-common.0.0.9173.dylib: /opt/homebrew/Cellar/openssl@3/3.6.2/lib/libssl.dylib
-bin/libllama-common.0.0.9173.dylib: /opt/homebrew/Cellar/openssl@3/3.6.2/lib/libcrypto.dylib
-bin/libllama-common.0.0.9173.dylib: bin/libggml.0.11.1.dylib
-bin/libllama-common.0.0.9173.dylib: bin/libggml-cpu.0.11.1.dylib
-bin/libllama-common.0.0.9173.dylib: bin/libggml-blas.0.11.1.dylib
-bin/libllama-common.0.0.9173.dylib: bin/libggml-metal.0.11.1.dylib
-bin/libllama-common.0.0.9173.dylib: bin/libggml-base.0.11.1.dylib
-bin/libllama-common.0.0.9173.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/link.txt
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/arg.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat-auto-parser-generator.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat-auto-parser-helpers.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat-diff-analyzer.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat-peg-parser.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/chat.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/common.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/console.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/debug.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/download.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/fit.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/hf-cache.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/json-partial.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/json-schema-to-grammar.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/llguidance.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/log.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/ngram-cache.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/ngram-map.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/ngram-mod.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/peg-parser.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/preset.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/regex-partial.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/reasoning-budget.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/sampling.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/speculative.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/unicode.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/lexer.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/parser.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/runtime.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/value.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/string.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/jinja/caps.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/__/__/__/license.cpp.o
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/build.make
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/libllama-common-base.a
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/vendor/cpp-httplib/libcpp-httplib.a
+bin/libllama-common.0.0.9202.dylib: bin/libllama.0.0.9202.dylib
+bin/libllama-common.0.0.9202.dylib: /opt/homebrew/Cellar/openssl@3/3.6.2/lib/libssl.dylib
+bin/libllama-common.0.0.9202.dylib: /opt/homebrew/Cellar/openssl@3/3.6.2/lib/libcrypto.dylib
+bin/libllama-common.0.0.9202.dylib: bin/libggml.0.12.0.dylib
+bin/libllama-common.0.0.9202.dylib: bin/libggml-cpu.0.12.0.dylib
+bin/libllama-common.0.0.9202.dylib: bin/libggml-blas.0.12.0.dylib
+bin/libllama-common.0.0.9202.dylib: bin/libggml-metal.0.12.0.dylib
+bin/libllama-common.0.0.9202.dylib: bin/libggml-base.0.12.0.dylib
+bin/libllama-common.0.0.9202.dylib: _deps/llama-build/common/CMakeFiles/llama-common.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_34) "Linking CXX shared library ../../../bin/libllama-common.dylib"
 	cd "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-build/common" && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/llama-common.dir/link.txt --verbose=$(VERBOSE)
-	cd "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-build/common" && $(CMAKE_COMMAND) -E cmake_symlink_library ../../../bin/libllama-common.0.0.9173.dylib ../../../bin/libllama-common.0.dylib ../../../bin/libllama-common.dylib
+	cd "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-build/common" && $(CMAKE_COMMAND) -E cmake_symlink_library ../../../bin/libllama-common.0.0.9202.dylib ../../../bin/libllama-common.0.dylib ../../../bin/libllama-common.dylib
 
-bin/libllama-common.0.dylib: bin/libllama-common.0.0.9173.dylib
+bin/libllama-common.0.dylib: bin/libllama-common.0.0.9202.dylib
 	@$(CMAKE_COMMAND) -E touch_nocreate bin/libllama-common.0.dylib
 
-bin/libllama-common.dylib: bin/libllama-common.0.0.9173.dylib
+bin/libllama-common.dylib: bin/libllama-common.0.0.9202.dylib
 	@$(CMAKE_COMMAND) -E touch_nocreate bin/libllama-common.dylib
 
 # Rule to build all files generated by this target.

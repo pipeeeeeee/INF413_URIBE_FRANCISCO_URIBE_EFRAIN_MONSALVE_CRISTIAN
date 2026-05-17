@@ -303,32 +303,32 @@ ggml__cpu_OBJECTS = \
 # External object files for target ggml-cpu
 ggml__cpu_EXTERNAL_OBJECTS =
 
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/quants.c.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/repack.cpp.o
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/build.make
-bin/libggml-cpu.0.11.1.dylib: bin/libggml-base.0.11.1.dylib
-bin/libggml-cpu.0.11.1.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/link.txt
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/quants.c.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/repack.cpp.o
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/build.make
+bin/libggml-cpu.0.12.0.dylib: bin/libggml-base.0.12.0.dylib
+bin/libggml-cpu.0.12.0.dylib: _deps/llama-build/ggml/src/CMakeFiles/ggml-cpu.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_16) "Linking CXX shared library ../../../../bin/libggml-cpu.dylib"
 	cd "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-build/ggml/src" && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ggml-cpu.dir/link.txt --verbose=$(VERBOSE)
-	cd "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-build/ggml/src" && $(CMAKE_COMMAND) -E cmake_symlink_library ../../../../bin/libggml-cpu.0.11.1.dylib ../../../../bin/libggml-cpu.0.dylib ../../../../bin/libggml-cpu.dylib
+	cd "/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/_deps/llama-build/ggml/src" && $(CMAKE_COMMAND) -E cmake_symlink_library ../../../../bin/libggml-cpu.0.12.0.dylib ../../../../bin/libggml-cpu.0.dylib ../../../../bin/libggml-cpu.dylib
 
-bin/libggml-cpu.0.dylib: bin/libggml-cpu.0.11.1.dylib
+bin/libggml-cpu.0.dylib: bin/libggml-cpu.0.12.0.dylib
 	@$(CMAKE_COMMAND) -E touch_nocreate bin/libggml-cpu.0.dylib
 
-bin/libggml-cpu.dylib: bin/libggml-cpu.0.11.1.dylib
+bin/libggml-cpu.dylib: bin/libggml-cpu.0.12.0.dylib
 	@$(CMAKE_COMMAND) -E touch_nocreate bin/libggml-cpu.dylib
 
 # Rule to build all files generated by this target.

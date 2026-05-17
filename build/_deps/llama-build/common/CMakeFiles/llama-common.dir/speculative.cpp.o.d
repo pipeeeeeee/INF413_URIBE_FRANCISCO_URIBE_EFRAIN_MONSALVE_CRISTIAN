@@ -808,6 +808,7 @@ _deps/llama-build/common/CMakeFiles/llama-common.dir/speculative.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/print \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/unistd.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/map \
+  /Users/pipe/llama.cpp/common/../src/llama-ext.h \
   /Users/pipe/llama.cpp/common/log.h \
   /Users/pipe/llama.cpp/common/ngram-cache.h \
   /Users/pipe/llama.cpp/common/ngram-map.h \

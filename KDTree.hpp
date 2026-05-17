@@ -94,6 +94,22 @@ private:
             searchRecursive(far, query, depth + 1, best_idx, best_dist_sq);
         }
     }
+
+public:
+    size_t memoriaBytes() const {
+        return estimarMemoria(root_.get());
+    }
+
+private:
+    size_t estimarMemoria(const Node* node) const {
+        if (!node) return 0;
+        size_t bytes = sizeof(Node);
+        bytes += node->point.size() * sizeof(float);
+        bytes += estimarMemoria(node->left.get());
+        bytes += estimarMemoria(node->right.get());
+        return bytes;
+    }
+
 };
 
 #endif // KDTREE_HPP

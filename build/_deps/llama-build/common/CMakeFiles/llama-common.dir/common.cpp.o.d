@@ -810,6 +810,7 @@ _deps/llama-build/common/CMakeFiles/llama-common.dir/common.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/map \
   /Users/pipe/llama.cpp/common/fit.h /Users/pipe/llama.cpp/common/log.h \
   /Users/pipe/llama.cpp/common/sampling.h \
+  /Users/pipe/llama.cpp/common/speculative.h \
   /Users/pipe/llama.cpp/common/unicode.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cinttypes \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/inttypes.h \

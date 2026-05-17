@@ -95,13 +95,13 @@ json_embeddings_EXTERNAL_OBJECTS =
 
 json_embeddings: CMakeFiles/json_embeddings.dir/json_embeddings.cpp.o
 json_embeddings: CMakeFiles/json_embeddings.dir/build.make
-json_embeddings: bin/libllama-common.0.0.9173.dylib
-json_embeddings: bin/libllama.0.0.9173.dylib
-json_embeddings: bin/libggml.0.11.1.dylib
-json_embeddings: bin/libggml-cpu.0.11.1.dylib
-json_embeddings: bin/libggml-blas.0.11.1.dylib
-json_embeddings: bin/libggml-metal.0.11.1.dylib
-json_embeddings: bin/libggml-base.0.11.1.dylib
+json_embeddings: bin/libllama-common.0.0.9202.dylib
+json_embeddings: bin/libllama.0.0.9202.dylib
+json_embeddings: bin/libggml.0.12.0.dylib
+json_embeddings: bin/libggml-cpu.0.12.0.dylib
+json_embeddings: bin/libggml-blas.0.12.0.dylib
+json_embeddings: bin/libggml-metal.0.12.0.dylib
+json_embeddings: bin/libggml-base.0.12.0.dylib
 json_embeddings: _deps/llama-build/common/libllama-common-base.a
 json_embeddings: CMakeFiles/json_embeddings.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/pipe/Desktop/Escritorio - MacBook Air de Cristian/DISEÑO Y ANALISIS DE ALGORITMOS/trabajo_U2/llama-embeddings/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable json_embeddings"

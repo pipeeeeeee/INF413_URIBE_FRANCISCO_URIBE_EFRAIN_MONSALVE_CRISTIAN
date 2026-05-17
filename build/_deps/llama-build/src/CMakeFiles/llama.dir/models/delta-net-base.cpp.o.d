@@ -809,4 +809,5 @@ _deps/llama-build/src/CMakeFiles/llama.dir/models/delta-net-base.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/unordered_set \
   /Users/pipe/llama.cpp/src/./llama-model-loader.h \
   /Users/pipe/llama.cpp/src/./llama-impl.h \
-  /Users/pipe/llama.cpp/src/./llama-mmap.h
+  /Users/pipe/llama.cpp/src/./llama-mmap.h \
+  /Users/pipe/llama.cpp/src/./llama-memory-recurrent.h

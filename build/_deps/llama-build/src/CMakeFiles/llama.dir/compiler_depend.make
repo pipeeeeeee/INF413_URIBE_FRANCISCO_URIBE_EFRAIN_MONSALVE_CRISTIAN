@@ -2416,13 +2416,18 @@ _deps/llama-build/src/CMakeFiles/llama.dir/llama-batch.cpp.o: /Users/pipe/llama.
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h \
   /Users/pipe/llama.cpp/ggml/include/ggml-alloc.h \
   /Users/pipe/llama.cpp/ggml/include/ggml-backend.h \
+  /Users/pipe/llama.cpp/ggml/include/ggml-cpp.h \
   /Users/pipe/llama.cpp/ggml/include/ggml-cpu.h \
   /Users/pipe/llama.cpp/ggml/include/ggml-opt.h \
   /Users/pipe/llama.cpp/ggml/include/ggml.h \
   /Users/pipe/llama.cpp/ggml/include/gguf.h \
   /Users/pipe/llama.cpp/include/llama.h \
+  /Users/pipe/llama.cpp/src/llama-adapter.h \
+  /Users/pipe/llama.cpp/src/llama-arch.h \
   /Users/pipe/llama.cpp/src/llama-batch.h \
   /Users/pipe/llama.cpp/src/llama-cparams.h \
+  /Users/pipe/llama.cpp/src/llama-graph.h \
+  /Users/pipe/llama.cpp/src/llama-hparams.h \
   /Users/pipe/llama.cpp/src/llama-impl.h \
   /Users/pipe/llama.cpp/src/llama-memory.h \
   /Users/pipe/llama.cpp/src/llama-vocab.h
@@ -12069,6 +12074,7 @@ _deps/llama-build/src/CMakeFiles/llama.dir/llama-memory.cpp.o: /Users/pipe/llama
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_locale.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_mb_cur_max.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_printf.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_static_assert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h \
@@ -12097,6 +12103,7 @@ _deps/llama-build/src/CMakeFiles/llama.dir/llama-memory.cpp.o: /Users/pipe/llama
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/limits.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/signal.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/types.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/assert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/adjacent_find.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/all_of.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/any_of.h \
@@ -12526,6 +12533,7 @@ _deps/llama-build/src/CMakeFiles/llama.dir/llama-memory.cpp.o: /Users/pipe/llama
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_base_of.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_bounded_array.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_callable.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_char_like_type.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_class.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_compound.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_const.h \
@@ -12632,6 +12640,8 @@ _deps/llama-build/src/CMakeFiles/llama.dir/llama-memory.cpp.o: /Users/pipe/llama
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/array \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/atomic \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/bit \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/bitset \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cassert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cctype \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cerrno \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/climits \
@@ -12666,6 +12676,7 @@ _deps/llama-build/src/CMakeFiles/llama.dir/llama-memory.cpp.o: /Users/pipe/llama
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/new \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/optional \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/ratio \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/set \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stdbool.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stddef.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stdexcept \
@@ -12839,11 +12850,18 @@ _deps/llama-build/src/CMakeFiles/llama.dir/llama-memory.cpp.o: /Users/pipe/llama
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h \
   /Users/pipe/llama.cpp/ggml/include/ggml-alloc.h \
   /Users/pipe/llama.cpp/ggml/include/ggml-backend.h \
+  /Users/pipe/llama.cpp/ggml/include/ggml-cpp.h \
   /Users/pipe/llama.cpp/ggml/include/ggml-cpu.h \
   /Users/pipe/llama.cpp/ggml/include/ggml-opt.h \
   /Users/pipe/llama.cpp/ggml/include/ggml.h \
   /Users/pipe/llama.cpp/ggml/include/gguf.h \
   /Users/pipe/llama.cpp/include/llama.h \
+  /Users/pipe/llama.cpp/src/llama-adapter.h \
+  /Users/pipe/llama.cpp/src/llama-arch.h \
+  /Users/pipe/llama.cpp/src/llama-batch.h \
+  /Users/pipe/llama.cpp/src/llama-cparams.h \
+  /Users/pipe/llama.cpp/src/llama-graph.h \
+  /Users/pipe/llama.cpp/src/llama-hparams.h \
   /Users/pipe/llama.cpp/src/llama-memory.h
 
 _deps/llama-build/src/CMakeFiles/llama.dir/llama-mmap.cpp.o: /Users/pipe/llama.cpp/src/llama-mmap.cpp \
@@ -38155,6 +38173,7 @@ _deps/llama-build/src/CMakeFiles/llama.dir/models/delta-net-base.cpp.o: /Users/p
   /Users/pipe/llama.cpp/src/llama-graph.h \
   /Users/pipe/llama.cpp/src/llama-hparams.h \
   /Users/pipe/llama.cpp/src/llama-impl.h \
+  /Users/pipe/llama.cpp/src/llama-memory-recurrent.h \
   /Users/pipe/llama.cpp/src/llama-memory.h \
   /Users/pipe/llama.cpp/src/llama-mmap.h \
   /Users/pipe/llama.cpp/src/llama-model-loader.h \

@@ -796,10 +796,15 @@ _deps/llama-build/src/CMakeFiles/llama.dir/llama-batch.cpp.o: \
   /Users/pipe/llama.cpp/src/llama-impl.h \
   /Users/pipe/llama.cpp/src/llama-vocab.h \
   /Users/pipe/llama.cpp/src/llama-memory.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/map \
+  /Users/pipe/llama.cpp/src/llama-graph.h \
+  /Users/pipe/llama.cpp/src/llama-arch.h \
+  /Users/pipe/llama.cpp/src/llama-hparams.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cassert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/assert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_static_assert.h \
+  /Users/pipe/llama.cpp/src/llama-adapter.h \
+  /Users/pipe/llama.cpp/ggml/src/../include/ggml-cpp.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/map \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/sstream \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__ostream/basic_ostream.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/istream \

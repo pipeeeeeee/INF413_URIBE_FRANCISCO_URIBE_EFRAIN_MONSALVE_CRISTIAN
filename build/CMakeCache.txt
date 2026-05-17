@@ -691,6 +691,10 @@ LLAMA_BUILD_TESTS:BOOL=OFF
 LLAMA_BUILD_TOOLS:BOOL=OFF
 
 //llama: build the embedded Web UI for server
+LLAMA_BUILD_UI:BOOL=ON
+
+//llama: build the embedded Web UI for server (deprecated: use
+// LLAMA_BUILD_UI)
 LLAMA_BUILD_WEBUI:BOOL=ON
 
 //llama: enable -Werror flag
@@ -724,8 +728,12 @@ LLAMA_TESTS_INSTALL:BOOL=ON
 //llama: install tools
 LLAMA_TOOLS_INSTALL:BOOL=OFF
 
-//llama: use prebuilt WebUI from HF Bucket when available (requires
-// LLAMA_BUILD_WEBUI=ON)
+//llama: use prebuilt UI from HF Bucket when available (requires
+// LLAMA_BUILD_UI=ON)
+LLAMA_USE_PREBUILT_UI:BOOL=ON
+
+//llama: use prebuilt WebUI from HF Bucket when available (deprecated:
+// use LLAMA_USE_PREBUILT_UI)
 LLAMA_USE_PREBUILT_WEBUI:BOOL=ON
 
 //Use system libggml

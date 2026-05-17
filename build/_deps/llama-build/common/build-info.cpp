@@ -3,8 +3,8 @@
 #include <cstdio>
 #include <string>
 
-int LLAMA_BUILD_NUMBER = 9173;
-char const * LLAMA_COMMIT = "49d1701bd";
+int LLAMA_BUILD_NUMBER = 9202;
+char const * LLAMA_COMMIT = "e0de4c241";
 char const * LLAMA_COMPILER = "AppleClang 17.0.0.17000013";
 char const * LLAMA_BUILD_TARGET = "Darwin arm64";
 
